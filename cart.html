@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart - Aura</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <a href="/" class="logo">Aura.</a>
+    <div style="display:flex; gap: 1.5rem;">
+      <a href="/cart.html" class="btn-icon" style="text-decoration:none; position:relative; box-shadow: inset 4px 4px 8px rgba(163,177,198,0.6), inset -4px -4px 8px rgba(255,255,255,0.5);">
+        <i data-lucide="shopping-cart"></i>
+        <span class="cart-badge" style="position:absolute; top:-5px; right:-5px; background:var(--accent); color:white; font-size:10px; font-weight:bold; border-radius:50%; width:18px; height:18px; display:flex; align-items:center; justify-content:center;">0</span>
+      </a>
+    </div>
+  </nav>
+
+  <div style="padding-top:4rem; max-width:1100px; margin:0 auto; padding-bottom:4rem;">
+    <h1 style="font-size:2.5rem; font-weight:700; color:#2d3748; margin-bottom:3rem; text-align:center;">Shopping Cart</h1>
+    
+    <div style="display:grid; grid-template-columns: 1.5fr 1fr; gap:4rem;" id="cartLayout">
+      <div id="cartItems">
+        <!-- items -->
+      </div>
+      <div>
+        <div class="neumorphic" style="padding:2.5rem; border-radius:24px; height:fit-content;">
+          <h2 style="font-size:1.5rem; font-weight:600; margin-bottom:2rem; color:#2d3748;">Summary</h2>
+          <div style="display:flex; justify-content:space-between; margin-bottom:1rem; color:var(--text-main);">
+            <span>Subtotal</span> <span id="subTotal">$0.00</span>
+          </div>
+          <div style="height:2px; background:var(--bg); border-radius:1px; box-shadow: inset 1px 1px 3px rgba(163,177,198,0.6), inset -1px -1px 3px rgba(255,255,255,0.5); margin:1.5rem 0;"></div>
+          <div style="display:flex; justify-content:space-between; margin-bottom:3rem; font-size:1.5rem; font-weight:700; color:var(--accent);">
+            <span>Total</span> <span id="totalAmt">$0.00</span>
+          </div>
+          <button class="btn-neu" style="width:100%; justify-content:center; font-size:1.125rem;">Checkout</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script type="module" src="/cart.js"></script>
+</body>
+</html>
